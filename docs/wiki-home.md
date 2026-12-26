@@ -1,8 +1,6 @@
-# Brand Design System Starter Wiki
+# Design system starter
 
-This wiki explains how to use the Brand Design System Starter as a portable implementation layer for brand-consistent front-end work.
-
-The repo is designed for situations where brand guidance, design references, Figma notes, code examples, and assets exist in different places, but teams still need a repeatable way to turn that material into usable design-system structure.
+This is the original implementation guide. For a new project, start with the [brand context system](https://github.com/silvermanjared-web/brand-context-system). For the portfolio’s typography, palette, and editorial guidance, see [Jared Silverman’s brand guide](https://github.com/silvermanjared-web/growth-architecture-os/tree/main/08-brand-and-voice).
 
 ## What this project does
 
