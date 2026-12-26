@@ -1,45 +1,20 @@
-# Brand Design System Starter
+![One change, every button.](assets/cover.svg)
 
-> **Historical reference.** The active public context-to-design workflow now lives in [AI Context & Design System](https://github.com/silvermanjared-web/brand-context-system).
+# Brand design system starter
 
-This repository is retained to preserve the earlier standalone implementation layer: design tokens, foundations, component guidance, CSS variables, and AI-assisted front-end handoff.
+**Historical reference.** The [brand context system](https://github.com/silvermanjared-web/brand-context-system) is the current project. This earlier version shows how to carry one design choice into the components that use it.
 
-It is no longer the preferred entry point for the portfolio because the context and implementation layers have been combined into one end-to-end system.
+## Trace a button style
 
-## Why it remains public
+Start with [the design values](design-tokens/tokens.json). Compare them with [the generated CSS](design-tokens/tokens.css), then look at the [button specification](components/button/README.md). Check visible focus, contrast, and the [accessibility guidance](foundations/accessibility.md).
 
-The repository still demonstrates a useful earlier pattern:
+~~~bash
+npm run check
+npm run tokens:css
+~~~
 
-- canonical design tokens;
-- generated CSS variables;
-- component-level implementation guidance;
-- accessibility and foundation documentation;
-- AI handoff instructions;
-- deterministic structure validation.
+The first command validates the structure. The second rebuilds the CSS variables. If the output changes, review the source values and the generated file together.
 
-## Current source of truth
+The example retains its original palette. [My current portfolio guide](https://github.com/silvermanjared-web/growth-architecture-os/tree/main/08-brand-and-voice) covers Jared Silverman’s personal identity.
 
-Use [AI Context & Design System](https://github.com/silvermanjared-web/brand-context-system) for the active workflow:
-
-```mermaid
-flowchart LR
-    Context[Structured source context] --> Extract[AI-assisted extraction]
-    Extract --> Review[Human review]
-    Review --> Tokens[Canonical tokens]
-    Tokens --> CSS[Generated CSS]
-    Review --> Components[Component contracts]
-```
-
-The combined repository now owns context, extraction, implementation, validation, governance, and handoff in one place.
-
-## Related architecture
-
-- [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os)
-- [AI Operating System Reference](https://github.com/silvermanjared-web/growth-architecture-os/tree/main/04-ai-systems/ai-operating-system-reference)
-- [AI Context & Design System](https://github.com/silvermanjared-web/brand-context-system)
-
-## IP and usage
-
-This repository remains public for professional review and historical portfolio context. It is not licensed for commercial reuse, resale, model training, or derivative productization without permission.
-
-See [USAGE.md](USAGE.md).
+[Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
