@@ -1,4 +1,4 @@
-# Suggested GitHub Repo Metadata
+# Suggested GitHub repository details
 
 ## Repository name
 
@@ -6,17 +6,11 @@
 
 ## Short description
 
-Portable brand design system starter with tokens, foundations, components, and AI-assisted front-end handoff.
+An earlier design system. Follow one button from the original colors and type to keyboard focus and accessibility checks.
 
 ## Website URL
 
-Use either:
-
-`https://jaredmediagroup.com`
-
-or, if you want to tie it directly to GitHub:
-
-`https://github.com/silvermanjared-web/brand-design-system-starter`
+[Start with the button specification](https://github.com/silvermanjared-web/brand-design-system-starter/blob/main/components/button/README.md).
 
 ## Topics
 

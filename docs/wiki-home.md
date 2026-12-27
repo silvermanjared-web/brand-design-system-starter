@@ -15,32 +15,15 @@ Brand Design System Starter converts brand context into:
 
 The goal is not to replace a mature design system. The goal is to create a practical starter structure that makes brand execution easier to repeat.
 
-## How it fits with Brand Context System
+## Which button belongs on the page?
 
-This project pairs with Brand Context System.
+The [current project](https://github.com/silvermanjared-web/brand-context-system/blob/main/proof-points.md) follows a design decision from the brief into code. This earlier example uses its own palette.
 
-Use the two repos together like this:
+1. Read the [button specification](../components/button/README.md). Does the label tell someone what happens next?
+2. Compare the [original token values](../design-tokens/tokens.json) with the [generated CSS](../design-tokens/tokens.css).
+3. Check [contrast and keyboard focus](../foundations/accessibility.md) before handing off the design.
 
-1. Brand Context System gathers the inputs: brand rules, voice, Figma references, front-end code, assets, and examples.
-2. Brand Design System Starter turns those inputs into implementation-ready structure: tokens, foundations, components, CSS variables, examples, and AI handoff guidance.
-
-In simple terms: Brand Context System is the intake layer; Brand Design System Starter is the implementation layer.
-
-## Recommended workflow
-
-1. Start with the README to understand the system map.
-2. Review the design token source file for the source token structure.
-3. Review the generated CSS variables.
-4. Read the foundation files for color, typography, spacing, and accessibility rules.
-5. Review component specs for implementation guidance.
-6. Use the Claude handoff file when working with an AI coding assistant.
-7. Use the examples folder to understand the expected output shape.
-
-## Token workflow
-
-The token source of truth is the JSON token file. The CSS variables file is the implementation-facing output.
-
-The optional build script converts source tokens into CSS variables. The validation script checks that the expected repo structure is present.
+The [build script](../scripts/build-css-tokens.js) reads this starter’s `value` and `type` fields. The [Design Tokens Format Module 2025.10](https://www.designtokens.org/tr/2025.10/format/) documents the published format for comparison.
 
 ## Component workflow
 
@@ -76,8 +59,4 @@ The practical test: someone should be able to open the repo and understand how t
 
 ## Relationship to Growth Architecture OS
 
-This repo is part of a broader public operating-system portfolio.
-
-Growth Architecture OS explains the larger leadership and operating model. Brand Design System Starter shows one concrete implementation layer: turning fragmented brand and design context into repeatable front-end structure.
-
-That is the throughline: make the system visible, governable, and repeatable.
+[Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) connects design choices with the campaigns and customer journeys they support.
